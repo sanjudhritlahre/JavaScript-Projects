@@ -1,0 +1,121 @@
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Make body full height and flex container */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+span {
+  display: block;
+  font-size: 23px;
+}
+
+/* Allow main content to grow */
+.canvas {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+  align-items: center;
+}
+
+/* Push this section to bottom */
+.bottom-align {
+  margin-top: auto;
+}
+
+/* Container styling */
+.container {
+  display: flex;
+  gap: 10px;
+  justify-content: space-evenly;
+  background-color: white;
+  border-radius: 25px;
+  width: 900px;
+  padding: 8px 12px;
+  box-shadow:
+    0 4px 8px 0 rgba(0, 0, 0, 0.2),
+    0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+/* Example button styling */
+.button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid grey;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+#red {
+  background: red;
+}
+#green {
+  background: green;
+}
+#blue {
+  background: blue;
+}
+#yellow {
+  background: yellow;
+}
+
+#white {
+  background: white;
+}
+
+#black {
+  background: black;
+}
+
+#gray {
+  background: gray;
+}
+
+#brown {
+  background: brown;
+}
+
+#lime {
+  background-color: lime;
+}
+
+#teal {
+  background-color: teal;
+}
+
+#cyan {
+  background-color: cyan;
+}
+
+#pink {
+  background-color: pink;
+}
+
+#purple {
+  background-color: purple;
+}
+
+#orange {
+  background-color: orange;
+}
+
+#gold {
+  background: gold;
+}
+
+#navy {
+  background: navy;
+}
